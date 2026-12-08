@@ -20,6 +20,7 @@ O histórico de alterações está em [`CHANGELOG.md`](CHANGELOG.md).
 | Acrescentar, mudar ou retirar uma data | Editar [`datas.csv`](datas.csv) no GitHub ([como](#acrescentar-alterar-ou-retirar-uma-data)) |
 | Saber se a última atualização correu bem | Ver o selo "Gerar calendário" no topo desta página (verde = tudo bem) |
 | Perceber um aviso de falha | Abrir a Issue "Falha na atualização automática" ([o que fazer](#quando-algo-falha)) |
+| Tratar uma proposta do Dependabot | [Manutenção](#manutenção): aplicar num commit próprio, **sem merge** |
 
 ---
 
@@ -73,7 +74,7 @@ Não é preciso instalar nada: o script só usa o Python padrão.
 | `testes/` | Testes automáticos do gerador e do `datas.csv` |
 | `.github/workflows/gerar-calendario.yml` | Geração automática do calendário |
 | `.github/workflows/testes.yml` | Verificação automática em cada Pull Request e em cada alteração ao `main` |
-| `.github/dependabot.yml` | Propostas mensais de atualização das ações e das ferramentas |
+| `.github/dependabot.yml` | Avisos mensais de versões novas das ações (etiqueta "não fazer merge") |
 | `.github/pull_request_template.md` | Lista de verificação que aparece em cada Pull Request |
 | `ruff.toml`, `requirements-dev.txt` | Configuração e versão do verificador de código |
 | `.gitattributes` | Mantém as quebras de linha exigidas pelo formato do calendário |
@@ -139,7 +140,7 @@ python3 -m unittest discover -s testes -v
 
 ## Manutenção
 
-- **Dependências:** o gerador não usa bibliotecas externas. O Dependabot propõe uma vez por mês as atualizações das ações do GitHub e do verificador de código. Os testes correm em cada proposta: se ficarem a verde, basta fazer merge.
+- **Dependências:** o gerador não usa bibliotecas externas, e o verificador de código (`ruff`, em `requirements-dev.txt`) fica numa versão fixa, para os testes não mudarem de um dia para o outro. Uma vez por mês, o Dependabot verifica se há versões novas das ações do GitHub. Quando há, abre um Pull Request com a etiqueta **não fazer merge**: o merge poria o `dependabot[bot]` na lista de contribuidores. Em vez disso, aplica-se a mesma alteração num commit próprio, num ramo à parte, com um Pull Request (o ficheiro pode ser editado no próprio GitHub, escolhendo "Create a new branch" ao gravar). Quando os testes passarem, faz-se merge; o Dependabot fecha a sua proposta sozinho.
 - **Alterações ao código** (`gerar.py`, workflows): fazer num ramo à parte e abrir um Pull Request, para os testes correrem antes do merge. O modelo do Pull Request inclui uma lista de verificação.
 - **Revisão anual:** em dezembro, confirmar no histórico de publicações da FMC se há datas novas a acrescentar ou datas a retirar.
 - **Agendamento ativo:** num repositório público, o GitHub suspende os agendamentos ao fim de 60 dias sem atividade. Por isso, a execução mensal pede ao GitHub para manter o workflow ativo. Se, mesmo assim, aparecer no separador **Actions** o aviso "This scheduled workflow is disabled", basta abrir o workflow **Gerar calendário** e carregar em **Enable workflow**. Há margem: o calendário publicado cobre sempre os dois anos seguintes.
@@ -147,7 +148,7 @@ python3 -m unittest discover -s testes -v
 ## Segurança
 
 - O `main` está protegido contra *force push* e contra eliminação (Settings → Rules → Rulesets).
-- As ações do GitHub estão fixadas por *commit* (SHA), com a versão em comentário, para não mudarem sem uma proposta revista. O Dependabot atualiza-as.
+- As ações do GitHub estão fixadas por *commit* (SHA), com a versão em comentário, para não mudarem sem uma proposta revista. O Dependabot avisa quando há versões novas (ver "Manutenção").
 - Cada workflow tem só as permissões de que precisa: os testes só leem o repositório; a geração pode gravar o calendário e abrir o aviso de falha; o passo mensal que mantém o agendamento ativo só pode gerir os workflows.
 - Não há credenciais neste repositório.
 
