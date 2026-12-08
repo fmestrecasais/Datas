@@ -16,7 +16,7 @@ O histórico de alterações está em [`CHANGELOG.md`](CHANGELOG.md).
 Endereço do calendário:
 
 ```
-https://raw.githubusercontent.com/fmestrecasais/datas/main/calendario/datas-tematicas.ics
+https://raw.githubusercontent.com/fmestrecasais/Datas/main/calendario/datas-tematicas.ics
 ```
 
 | Aplicação | Como subscrever |
@@ -100,6 +100,10 @@ Para acrescentar uma data nova, basta juntar a linha a `datas.csv`. Nos dias int
 - **Páscoa:** o calendário marca o domingo de Páscoa. Em 2025, a mensagem foi publicada na Sexta-feira Santa.
 - **Ano Novo:** a mensagem tem sido publicada a 31 de dezembro ou a 1 de janeiro. O calendário marca 1 de janeiro.
 - **Subscrição pública:** para as aplicações de calendário conseguirem ler o ficheiro sem palavra-passe, o repositório tem de ser público. O conteúdo é apenas uma lista de datas.
+
+## Créditos
+
+Desenvolvido pela Fundação Mestre Casais, com apoio de ferramentas de IA.
 
 ## Direitos
 
