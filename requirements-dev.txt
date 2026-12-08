@@ -1,3 +1,3 @@
 # Ferramentas usadas só nos testes automáticos (não são precisas para gerar o calendário).
 # O Dependabot propõe as atualizações (ver .github/dependabot.yml).
-ruff==0.16.9
+ruff==0.17.6
