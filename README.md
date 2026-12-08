@@ -1,5 +1,7 @@
 # 📅 FMC Datas Temáticas
 
+![Gerar calendário](https://github.com/fmestrecasais/Datas/actions/workflows/gerar-calendario.yml/badge.svg) ![Testes](https://github.com/fmestrecasais/Datas/actions/workflows/testes.yml/badge.svg)
+
 Calendário das datas temáticas e institucionais que a Fundação Mestre Casais assinala nas redes sociais: dias internacionais ligados à sustentabilidade, aniversários e evocações da própria Fundação e mensagens de época.
 
 Serve para planear publicações com antecedência. Há duas formas de o usar:
@@ -8,6 +10,16 @@ Serve para planear publicações com antecedência. Há duas formas de o usar:
 - **Lista anual:** uma tabela por ano em [`listas/`](listas), com o dia da semana de cada data.
 
 O histórico de alterações está em [`CHANGELOG.md`](CHANGELOG.md).
+
+## Tarefas frequentes
+
+| Quero... | Como |
+|---|---|
+| Ver as datas na minha agenda | [Subscrever o calendário](#subscrever-o-calendário) (uma vez só) |
+| Ver a lista de um ano | Abrir [`listas/`](listas) e escolher o ano |
+| Acrescentar, mudar ou retirar uma data | Editar [`datas.csv`](datas.csv) no GitHub ([como](#acrescentar-alterar-ou-retirar-uma-data)) |
+| Saber se a última atualização correu bem | Ver o selo "Gerar calendário" no topo desta página (verde = tudo bem) |
+| Perceber um aviso de falha | Abrir a Issue "Falha na atualização automática" ([o que fazer](#quando-algo-falha)) |
 
 ---
 
@@ -46,6 +58,8 @@ As aplicações vão buscar as alterações sozinhas, mas cada uma tem o seu rit
  e no dia 1 de cada mês, e guarda o resultado no repositório
 ```
 
+Antes de gerar, `gerar.py` valida o `datas.csv`. Se houver um erro, a geração pára e nenhum ficheiro muda. Se nada mudou desde a última vez, o calendário não é regravado, para não haver commits sem alterações reais.
+
 Não é preciso instalar nada: o script só usa o Python padrão.
 
 ## Estrutura do repositório
@@ -56,14 +70,21 @@ Não é preciso instalar nada: o script só usa o Python padrão.
 | `gerar.py` | Gera o calendário e as listas a partir de `datas.csv` |
 | `calendario/datas-tematicas.ics` | O calendário para subscrever (gerado, não editar) |
 | `listas/<ano>.md` | A lista de cada ano (gerada, não editar) |
-| `.github/workflows/gerar-calendario.yml` | Execução automática |
+| `testes/` | Testes automáticos do gerador e do `datas.csv` |
+| `.github/workflows/gerar-calendario.yml` | Geração automática do calendário |
+| `.github/workflows/testes.yml` | Verificação automática em cada Pull Request e em cada alteração ao `main` |
+| `.github/dependabot.yml` | Propostas mensais de atualização das ações e das ferramentas |
+| `.github/pull_request_template.md` | Lista de verificação que aparece em cada Pull Request |
+| `ruff.toml`, `requirements-dev.txt` | Configuração e versão do verificador de código |
+| `.gitattributes` | Mantém as quebras de linha exigidas pelo formato do calendário |
 | `CHANGELOG.md` | Histórico das alterações |
+| `LICENSE` | Direitos reservados |
 
 ## Acrescentar, alterar ou retirar uma data
 
 Edita `datas.csv` diretamente no GitHub (ícone do lápis) e faz commit. O calendário e as listas são atualizados automaticamente em cerca de um minuto.
 
-Cada linha tem estas colunas, separadas por `;`:
+Cada linha tem estas colunas, separadas por `;`. Por isso, **não uses `;` dentro dos textos** (nas notas, usa vírgulas ou pontos).
 
 | Coluna | O que é | Exemplo |
 |---|---|---|
@@ -89,11 +110,45 @@ Cada linha tem estas colunas, separadas por `;`:
 
 Se precisares de uma regra nova (por exemplo, "segunda quinta-feira de novembro"), acrescenta-a à função `calcular()` em `gerar.py` e documenta-a nesta tabela.
 
+## Quando algo falha
+
+Se a geração falhar, o workflow abre uma Issue "Falha na atualização automática" (etiqueta `falha-automatica`) com o motivo, por exemplo:
+
+```
+linha 5: há ';' a mais (nas notas, usar vírgulas ou pontos)
+linha 9: regra '02-30': a data '02-30' não existe em 2024
+```
+
+Basta corrigir a linha indicada no `datas.csv`. A Issue fecha-se sozinha na execução seguinte que correr sem erros. Enquanto isso, o calendário publicado mantém-se como estava. Quem acompanha o repositório (botão **Watch**) recebe a notificação.
+
+## Testes e verificação
+
+Em cada Pull Request e em cada alteração ao `main`, o workflow **Testes** verifica:
+
+- o código, com o [ruff](https://docs.astral.sh/ruff/) (erros comuns e estilo);
+- o `datas.csv` (colunas, ids únicos, regras válidas, ligações em `https://`);
+- as regras de data (Páscoa, primeira segunda-feira, último sábado, intervalos), o formato do calendário (linhas até 75 octetos, quebras de linha CRLF, um evento por data e por ano) e as listas anuais.
+
+Um X vermelho no Pull Request indica que algo tem de ser corrigido antes do merge. Para correr os testes no teu computador:
+
+```
+pip install -r requirements-dev.txt
+ruff check .
+python3 -m unittest discover -s testes -v
+```
+
 ## Manutenção
 
-- **Avisos de falha:** se a geração falhar, o workflow abre uma Issue "Falha na atualização automática" (etiqueta `falha-automatica`), fechada automaticamente quando volta a funcionar. Quem acompanha o repositório (botão **Watch**) recebe a notificação.
-- **Dependências:** o script não usa bibliotecas externas. O Dependabot propõe uma vez por mês as atualizações das ações do GitHub.
-- **Proteção do `main`:** o ramo deve estar protegido contra *force push* e contra eliminação (Settings → Rules → Rulesets).
+- **Dependências:** o gerador não usa bibliotecas externas. O Dependabot propõe uma vez por mês as atualizações das ações do GitHub e do verificador de código. Os testes correm em cada proposta: se ficarem a verde, basta fazer merge.
+- **Alterações ao código** (`gerar.py`, workflows): fazer num ramo à parte e abrir um Pull Request, para os testes correrem antes do merge. O modelo do Pull Request inclui uma lista de verificação.
+- **Revisão anual:** em dezembro, confirmar no histórico de publicações da FMC se há datas novas a acrescentar ou datas a retirar.
+
+## Segurança
+
+- O `main` está protegido contra *force push* e contra eliminação (Settings → Rules → Rulesets).
+- As ações do GitHub estão fixadas por *commit* (SHA), com a versão em comentário, para não mudarem sem uma proposta revista. O Dependabot atualiza-as.
+- Cada workflow tem só as permissões de que precisa: os testes só leem o repositório; a geração pode gravar o calendário e abrir o aviso de falha.
+- Não há credenciais neste repositório.
 
 ## Critérios de seleção
 

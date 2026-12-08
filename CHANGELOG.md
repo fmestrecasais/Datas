@@ -2,6 +2,15 @@
 
 Registo das alterações relevantes ao projeto, da mais recente para a mais antiga. As atualizações automáticas do calendário não constam aqui (ver o histórico de commits).
 
+## 2026-12-08: qualidade e verificação
+
+- **Correção:** a nota do Ano Novo tinha um `;`, que é o separador do `datas.csv`, e a parte final da nota perdia-se no calendário. Corrigida.
+- **Validação do `datas.csv`:** antes de gerar, o script verifica colunas, ids únicos, regras e ligações. Se houver um erro, a geração pára sem alterar nada e a Issue de falha indica a linha e o motivo.
+- **Sem commits vazios:** se nada mudou além da data de geração, o calendário não é regravado.
+- **Testes automáticos** (`testes/`) e workflow **Testes** em cada Pull Request e em cada alteração ao `main`, com verificação do código pelo ruff.
+- **Segurança dos workflows:** ações fixadas por *commit* (SHA), permissões mínimas por job e limite de tempo de execução.
+- **Organização:** modelo de Pull Request com lista de verificação, `.gitattributes` para manter o formato do calendário, Dependabot também para o verificador de código, README com tarefas frequentes, resolução de problemas e secção de segurança.
+
 ## 2026-12-08: boas práticas
 
 - Aviso de falha em Issue (etiqueta `falha-automatica`), fechado automaticamente quando a geração volta a funcionar.

@@ -11,9 +11,8 @@ on:
     - cron: "0 5 1 * *"
   workflow_dispatch:
 
-permissions:
-  contents: write   # necessário para o commit automático no fim
-  issues: write     # necessário para abrir o aviso de falha
+# Sem permissões por omissão; cada job pede só o que precisa.
+permissions: {}
 
 concurrency:
   group: gerar-calendario
@@ -22,20 +21,29 @@ concurrency:
 jobs:
   gerar:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write   # commit automático do calendário e das listas
+      issues: write     # aviso de falha
     steps:
       - name: Obter o repositório
-        uses: actions/checkout@v5
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Preparar Python
-        uses: actions/setup-python@v6
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.11"
 
+      # Valida datas.csv antes de gerar: se houver um erro, nenhum ficheiro muda.
       - name: Gerar o calendário e as listas
-        run: python gerar.py
+        run: |
+          if ! python gerar.py 2> erros.txt; then
+            cat erros.txt
+            exit 1
+          fi
 
       - name: Guardar no repositório
-        uses: stefanzweifel/git-auto-commit-action@v7
+        uses: stefanzweifel/git-auto-commit-action@4dc6a2eaa28d93d9006234eba20f1ae71db6dced # v7.3.0
         with:
           commit_message: "Atualização automática do calendário"
           file_pattern: "calendario/*.ics listas/*.md"
@@ -49,8 +57,8 @@ jobs:
           GH_REPO: ${{ github.repository }}
           LIGACAO: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
-          CORPO="A execução de $(date -u +%d/%m/%Y) falhou. Detalhes: $LIGACAO"
-          if [ -s erros.txt ]; then CORPO="$CORPO"$'\n\n'"$(sed 's/^/- /' erros.txt)"; fi
+          CORPO="A geração do calendário de $(date -u +%d/%m/%Y) falhou. Detalhes: $LIGACAO"
+          if [ -s erros.txt ]; then CORPO="$CORPO"$'\n\n```\n'"$(cat erros.txt)"$'\n```'; fi
           gh label create falha-automatica --color B60205 --description "Aberto automaticamente quando a atualização falha" 2>/dev/null || true
           N=$(gh issue list --state open --label falha-automatica --json number --jq '.[0].number')
           if [ -n "$N" ]; then
