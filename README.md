@@ -142,12 +142,13 @@ python3 -m unittest discover -s testes -v
 - **Dependências:** o gerador não usa bibliotecas externas. O Dependabot propõe uma vez por mês as atualizações das ações do GitHub e do verificador de código. Os testes correm em cada proposta: se ficarem a verde, basta fazer merge.
 - **Alterações ao código** (`gerar.py`, workflows): fazer num ramo à parte e abrir um Pull Request, para os testes correrem antes do merge. O modelo do Pull Request inclui uma lista de verificação.
 - **Revisão anual:** em dezembro, confirmar no histórico de publicações da FMC se há datas novas a acrescentar ou datas a retirar.
+- **Agendamento ativo:** num repositório público, o GitHub suspende os agendamentos ao fim de 60 dias sem atividade. Por isso, a execução mensal pede ao GitHub para manter o workflow ativo. Se, mesmo assim, aparecer no separador **Actions** o aviso "This scheduled workflow is disabled", basta abrir o workflow **Gerar calendário** e carregar em **Enable workflow**. Há margem: o calendário publicado cobre sempre os dois anos seguintes.
 
 ## Segurança
 
 - O `main` está protegido contra *force push* e contra eliminação (Settings → Rules → Rulesets).
 - As ações do GitHub estão fixadas por *commit* (SHA), com a versão em comentário, para não mudarem sem uma proposta revista. O Dependabot atualiza-as.
-- Cada workflow tem só as permissões de que precisa: os testes só leem o repositório; a geração pode gravar o calendário e abrir o aviso de falha.
+- Cada workflow tem só as permissões de que precisa: os testes só leem o repositório; a geração pode gravar o calendário e abrir o aviso de falha; o passo mensal que mantém o agendamento ativo só pode gerir os workflows.
 - Não há credenciais neste repositório.
 
 ## Critérios de seleção

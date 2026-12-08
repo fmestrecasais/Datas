@@ -9,6 +9,7 @@ Registo das alterações relevantes ao projeto, da mais recente para a mais anti
 - **Sem commits vazios:** se nada mudou além da data de geração, o calendário não é regravado.
 - **Testes automáticos** (`testes/`) e workflow **Testes** em cada Pull Request e em cada alteração ao `main`, com verificação do código pelo ruff.
 - **Segurança dos workflows:** ações fixadas por *commit* (SHA), permissões mínimas por job e limite de tempo de execução.
+- **Agendamento sempre ativo:** num repositório público, o GitHub suspende os agendamentos ao fim de 60 dias sem atividade. A execução mensal passa a pedir ao GitHub para manter o workflow ativo.
 - **Organização:** modelo de Pull Request com lista de verificação, `.gitattributes` para manter o formato do calendário, Dependabot também para o verificador de código, README com tarefas frequentes, resolução de problemas e secção de segurança.
 
 ## 2026-12-08: boas práticas

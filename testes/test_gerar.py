@@ -102,7 +102,7 @@ class TestCalendario(unittest.TestCase):
             self.assertLessEqual(len(linha.encode("utf-8")), 75, linha)
 
     def test_um_evento_por_data_e_por_ano_com_uid_unico(self):
-        uids = [l for l in self.texto.split("\r\n") if l.startswith("UID:")]
+        uids = [linha for linha in self.texto.split("\r\n") if linha.startswith("UID:")]
         self.assertEqual(len(uids), len(self.linhas) * len(self.anos))
         self.assertEqual(len(uids), len(set(uids)))
 

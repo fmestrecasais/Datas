@@ -7,9 +7,6 @@ line-length = 120
 select = ["E", "F", "W", "B", "UP", "SIM", "PL"]
 ignore = [
     "E501",     # linhas longas: os textos em português leem-se melhor numa só linha
-    "E741",     # variável chamada "l"
     "PLR0911", "PLR0912", "PLR0913", "PLR0915",  # funções longas (scripts de automação)
-    "PLR2004",  # números fixos (meses, dias, colunas do Excel)
-    "PLW0603",  # uso de "global" para valores renovados durante a execução
-    "PLC0415",  # imports dentro de funções (bibliotecas só necessárias nessa função)
+    "PLR2004",  # números fixos (meses, dias)
 ]

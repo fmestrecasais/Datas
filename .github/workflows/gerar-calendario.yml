@@ -78,3 +78,19 @@ jobs:
           for N in $(gh issue list --state open --label falha-automatica --json number --jq '.[].number'); do
             gh issue close "$N" --comment "Resolvido: a execução de $(date -u +%d/%m/%Y) terminou sem erros. $LIGACAO"
           done
+
+  # Num repositório público, o GitHub suspende os agendamentos ao fim de 60
+  # dias sem atividade. Na execução mensal, este job pede ao GitHub para
+  # manter este workflow ativo, sem commits artificiais.
+  manter-ativo:
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: write    # só para manter o workflow ativo
+    steps:
+      - name: Manter o agendamento ativo
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: gh api --method PUT "repos/$GH_REPO/actions/workflows/gerar-calendario.yml/enable"
