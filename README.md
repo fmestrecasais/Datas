@@ -100,3 +100,7 @@ Para acrescentar uma data nova, basta juntar a linha a `datas.csv`. Nos dias int
 - **Páscoa:** o calendário marca o domingo de Páscoa. Em 2025, a mensagem foi publicada na Sexta-feira Santa.
 - **Ano Novo:** a mensagem tem sido publicada a 31 de dezembro ou a 1 de janeiro. O calendário marca 1 de janeiro.
 - **Subscrição pública:** para as aplicações de calendário conseguirem ler o ficheiro sem palavra-passe, o repositório tem de ser público. O conteúdo é apenas uma lista de datas.
+
+## Direitos
+
+© 2026 Fundação Mestre Casais. Todos os direitos reservados (ver [`LICENSE`](LICENSE)). O repositório é público apenas para permitir a subscrição do calendário. A utilização, cópia ou redistribuição do código e dos dados depende de autorização prévia da Fundação.
