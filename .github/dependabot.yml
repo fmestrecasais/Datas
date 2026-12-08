@@ -1,0 +1,10 @@
+# Propõe atualizações (Pull Requests) das ações do GitHub uma vez por mês.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    groups:
+      acoes:
+        patterns: ["*"]

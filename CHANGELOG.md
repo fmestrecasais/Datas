@@ -2,6 +2,11 @@
 
 Registo das alterações relevantes ao projeto, da mais recente para a mais antiga. As atualizações automáticas do calendário não constam aqui (ver o histórico de commits).
 
+## 2026-12-08: boas práticas
+
+- Aviso de falha em Issue (etiqueta `falha-automatica`), fechado automaticamente quando a geração volta a funcionar.
+- Dependabot para as ações do GitHub.
+
 ## 2026-12-08: direitos reservados
 
 - Acrescentado o ficheiro `LICENSE` e a secção "Direitos" no README: todos os direitos reservados à Fundação Mestre Casais; o repositório é público apenas para permitir a subscrição do calendário.
