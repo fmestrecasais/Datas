@@ -89,6 +89,12 @@ Cada linha tem estas colunas, separadas por `;`:
 
 Se precisares de uma regra nova (por exemplo, "segunda quinta-feira de novembro"), acrescenta-a à função `calcular()` em `gerar.py` e documenta-a nesta tabela.
 
+## Manutenção
+
+- **Avisos de falha:** se a geração falhar, o workflow abre uma Issue "Falha na atualização automática" (etiqueta `falha-automatica`), fechada automaticamente quando volta a funcionar. Quem acompanha o repositório (botão **Watch**) recebe a notificação.
+- **Dependências:** o script não usa bibliotecas externas. O Dependabot propõe uma vez por mês as atualizações das ações do GitHub.
+- **Proteção do `main`:** o ramo deve estar protegido contra *force push* e contra eliminação (Settings → Rules → Rulesets).
+
 ## Critérios de seleção
 
 A lista parte do que a Fundação efetivamente publicou: são as datas assinaladas nas redes sociais da FMC (Facebook, Instagram e LinkedIn) em 2024, 2025 e 2026, levantadas em dezembro de 2026. A coluna `publicado` regista em que anos cada uma foi assinalada.

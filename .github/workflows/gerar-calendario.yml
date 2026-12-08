@@ -13,6 +13,7 @@ on:
 
 permissions:
   contents: write   # necessário para o commit automático no fim
+  issues: write     # necessário para abrir o aviso de falha
 
 concurrency:
   group: gerar-calendario
@@ -38,3 +39,34 @@ jobs:
         with:
           commit_message: "Atualização automática do calendário"
           file_pattern: "calendario/*.ics listas/*.md"
+
+      # Quando a execução falha, abre uma Issue (ou comenta a que já estiver
+      # aberta). Quem acompanha o repositório ("Watch") recebe a notificação.
+      - name: Abrir aviso de falha (Issue)
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          LIGACAO: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          CORPO="A execução de $(date -u +%d/%m/%Y) falhou. Detalhes: $LIGACAO"
+          if [ -s erros.txt ]; then CORPO="$CORPO"$'\n\n'"$(sed 's/^/- /' erros.txt)"; fi
+          gh label create falha-automatica --color B60205 --description "Aberto automaticamente quando a atualização falha" 2>/dev/null || true
+          N=$(gh issue list --state open --label falha-automatica --json number --jq '.[0].number')
+          if [ -n "$N" ]; then
+            gh issue comment "$N" --body "$CORPO"
+          else
+            gh issue create --title "Falha na atualização automática" --label falha-automatica --body "$CORPO"
+          fi
+
+      # Quando volta a funcionar, fecha o aviso que estiver aberto.
+      - name: Fechar aviso de falha
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          LIGACAO: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          for N in $(gh issue list --state open --label falha-automatica --json number --jq '.[].number'); do
+            gh issue close "$N" --comment "Resolvido: a execução de $(date -u +%d/%m/%Y) terminou sem erros. $LIGACAO"
+          done
