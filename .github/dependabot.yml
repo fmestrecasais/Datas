@@ -1,5 +1,12 @@
-# Propõe atualizações (Pull Requests) uma vez por mês: ações do GitHub e
-# ferramentas de verificação. Os testes automáticos correm em cada proposta.
+# Uma vez por mês, o Dependabot verifica se há versões novas das ações do
+# GitHub. Os testes automáticos correm em cada proposta. (O gerador não usa
+# bibliotecas externas e o verificador de código, ruff, fica numa versão fixa.)
+#
+# NÃO SE FAZ MERGE DESTAS PROPOSTAS: o dependabot[bot] passaria a constar dos
+# contribuidores do repositório. Aplica-se a mesma alteração num commit
+# próprio; o Dependabot fecha a proposta sozinho quando vê a versão nova no
+# main (ver "Manutenção" no README). As propostas levam a etiqueta
+# "não fazer merge".
 version: 2
 updates:
   - package-ecosystem: "github-actions"
@@ -8,15 +15,7 @@ updates:
       interval: "monthly"
     commit-message:
       prefix: "Dependências"
+    labels: ["não fazer merge"]
     groups:
       acoes:
-        patterns: ["*"]
-  - package-ecosystem: "pip"
-    directory: "/"
-    schedule:
-      interval: "monthly"
-    commit-message:
-      prefix: "Dependências"
-    groups:
-      python:
         patterns: ["*"]

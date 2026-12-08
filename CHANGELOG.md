@@ -2,6 +2,11 @@
 
 Registo das alterações relevantes ao projeto, da mais recente para a mais antiga. As atualizações automáticas do calendário não constam aqui (ver o histórico de commits).
 
+## 2026-12-08: propostas do Dependabot só como aviso
+
+- As propostas do Dependabot levam a etiqueta "não fazer merge" e aplicam-se num commit próprio, para o `dependabot[bot]` não constar dos contribuidores (ver "Manutenção" no README).
+- O Dependabot passa a vigiar só as ações do GitHub; o ruff fica numa versão fixa (0.17.6).
+
 ## 2026-12-08: qualidade e verificação
 
 - **Correção:** a nota do Ano Novo tinha um `;`, que é o separador do `datas.csv`, e a parte final da nota perdia-se no calendário. Corrigida.
