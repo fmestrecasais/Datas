@@ -1,10 +1,22 @@
-# Propõe atualizações (Pull Requests) das ações do GitHub uma vez por mês.
+# Propõe atualizações (Pull Requests) uma vez por mês: ações do GitHub e
+# ferramentas de verificação. Os testes automáticos correm em cada proposta.
 version: 2
 updates:
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
       interval: "monthly"
+    commit-message:
+      prefix: "Dependências"
     groups:
       acoes:
+        patterns: ["*"]
+  - package-ecosystem: "pip"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    commit-message:
+      prefix: "Dependências"
+    groups:
+      python:
         patterns: ["*"]
