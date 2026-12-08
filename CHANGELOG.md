@@ -4,7 +4,7 @@ Registo das alterações relevantes ao projeto, da mais recente para a mais anti
 
 ## 2026-12-08: prefixo nos títulos
 
-- Os eventos do calendário passam a ter o prefixo `[FMC]` no título, para se distinguirem das restantes entradas da agenda. Configurável na variável `PREFIXO` de `gerar.py`.
+- Os eventos do calendário passam a ter o prefixo `[FMC_DT]` (FMC, Datas Temáticas) no título, para se distinguirem das restantes entradas da agenda. Configurável na variável `PREFIXO` de `gerar.py`.
 
 ## 2026-12-08: criação do projeto
 

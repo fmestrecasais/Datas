@@ -34,7 +34,7 @@ PASTA_LISTAS = os.path.join(PASTA, "listas")
 NOME_CALENDARIO = "FMC | Datas Temáticas"
 # Prefixo do título de cada evento no calendário, para distinguir estas datas
 # das restantes entradas da agenda. Deixar "" para não usar prefixo.
-PREFIXO = "[FMC] "
+PREFIXO = "[FMC_DT] "
 DIAS_SEMANA = ["segunda-feira", "terça-feira", "quarta-feira", "quinta-feira",
                "sexta-feira", "sábado", "domingo"]
 MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho",

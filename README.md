@@ -26,7 +26,7 @@ https://raw.githubusercontent.com/fmestrecasais/datas/main/calendario/datas-tema
 | **Mac (Calendário)** | Ficheiro → **Nova subscrição de calendário** → colar o endereço |
 | **Google Calendar** | Outros calendários → **+** → **A partir do URL** → colar o endereço |
 
-As datas aparecem como eventos de dia inteiro, com o prefixo `[FMC]` no título (ex.: "[FMC] Dia Mundial do Ambiente"), sem alarme e sem marcar a agenda como ocupada. O prefixo pode ser mudado na variável `PREFIXO` de `gerar.py`. A descrição de cada evento indica a entidade que a instituiu e, quando existe, a fonte.
+As datas aparecem como eventos de dia inteiro, com o prefixo `[FMC_DT]` no título (ex.: "[FMC_DT] Dia Mundial do Ambiente"), sem alarme e sem marcar a agenda como ocupada. O prefixo pode ser mudado na variável `PREFIXO` de `gerar.py`. A descrição de cada evento indica a entidade que a instituiu e, quando existe, a fonte.
 
 As aplicações vão buscar as alterações sozinhas, mas cada uma tem o seu ritmo: o Outlook e o Google podem demorar até um dia a mostrar uma data nova.
 
