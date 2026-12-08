@@ -1,0 +1,40 @@
+name: Gerar calendário
+
+# Gera o calendário (.ics) e as listas anuais sempre que datas.csv ou o script
+# mudam, e no dia 1 de cada mês (para o calendário avançar com os anos).
+# Também se pode executar à mão no separador "Actions".
+on:
+  push:
+    branches: [main]
+    paths: ["datas.csv", "gerar.py"]
+  schedule:
+    - cron: "0 5 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write   # necessário para o commit automático no fim
+
+concurrency:
+  group: gerar-calendario
+  cancel-in-progress: false
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Obter o repositório
+        uses: actions/checkout@v5
+
+      - name: Preparar Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+
+      - name: Gerar o calendário e as listas
+        run: python gerar.py
+
+      - name: Guardar no repositório
+        uses: stefanzweifel/git-auto-commit-action@v7
+        with:
+          commit_message: "Atualização automática do calendário"
+          file_pattern: "calendario/*.ics listas/*.md"

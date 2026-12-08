@@ -1,0 +1,10 @@
+# Histórico de alterações
+
+Registo das alterações relevantes ao projeto, da mais recente para a mais antiga. As atualizações automáticas do calendário não constam aqui (ver o histórico de commits).
+
+## 2026-12-08: criação do projeto
+
+- Lista inicial de 12 datas em `datas.csv`, levantadas a partir das publicações da FMC no Facebook, no Instagram e no LinkedIn em 2024, 2025 e 2026. A coluna `publicado` regista os anos em que cada data foi assinalada.
+- `gerar.py` gera o calendário para subscrever (`calendario/datas-tematicas.ics`) e uma lista por ano (`listas/`), para o ano anterior, o corrente e os dois seguintes.
+- Regras de data: fixa, primeira segunda-feira do mês, último sábado do mês, intervalo de dias e Páscoa.
+- Workflow do GitHub Actions: gera tudo quando `datas.csv` muda e no dia 1 de cada mês.
