@@ -32,6 +32,9 @@ FICHEIRO_ICS = os.path.join(PASTA, "calendario", "datas-tematicas.ics")
 PASTA_LISTAS = os.path.join(PASTA, "listas")
 
 NOME_CALENDARIO = "FMC | Datas Temáticas"
+# Prefixo do título de cada evento no calendário, para distinguir estas datas
+# das restantes entradas da agenda. Deixar "" para não usar prefixo.
+PREFIXO = "[FMC] "
 DIAS_SEMANA = ["segunda-feira", "terça-feira", "quarta-feira", "quinta-feira",
                "sexta-feira", "sábado", "domingo"]
 MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho",
@@ -165,7 +168,7 @@ def gerar_ics(linhas, anos):
                 f"DTSTAMP:{agora}",
                 f"DTSTART;VALUE=DATE:{e['inicio']:%Y%m%d}",
                 f"DTEND;VALUE=DATE:{e['fim'] + datetime.timedelta(days=1):%Y%m%d}",
-                f"SUMMARY:{_escapar(e['titulo'])}",
+                f"SUMMARY:{_escapar(PREFIXO + e['titulo'])}",
                 f"DESCRIPTION:{_escapar(chr(10).join(descricao))}",
                 f"CATEGORIES:{_escapar(e['categoria'])}",
                 "TRANSP:TRANSPARENT",  # não aparece como "ocupado" na agenda

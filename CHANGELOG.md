@@ -2,6 +2,10 @@
 
 Registo das alterações relevantes ao projeto, da mais recente para a mais antiga. As atualizações automáticas do calendário não constam aqui (ver o histórico de commits).
 
+## 2026-12-08: prefixo nos títulos
+
+- Os eventos do calendário passam a ter o prefixo `[FMC]` no título, para se distinguirem das restantes entradas da agenda. Configurável na variável `PREFIXO` de `gerar.py`.
+
 ## 2026-12-08: criação do projeto
 
 - Lista inicial de 12 datas em `datas.csv`, levantadas a partir das publicações da FMC no Facebook, no Instagram e no LinkedIn em 2024, 2025 e 2026. A coluna `publicado` regista os anos em que cada data foi assinalada.

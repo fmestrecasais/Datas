@@ -10,10 +10,10 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:ano-novo-2025@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20250101
 DTEND;VALUE=DATE:20250102
-SUMMARY:Ano Novo
+SUMMARY:[FMC] Ano Novo
 DESCRIPTION:Assinalado pela FMC em: 2024\, 2026\nMensagem de Ano Novo. Em 2
  024 foi publicada a 31 de dezembro
 CATEGORIES:Institucional
@@ -21,10 +21,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:clean-energy-2025@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20250126
 DTEND;VALUE=DATE:20250127
-SUMMARY:Dia Internacional da Energia Limpa
+SUMMARY:[FMC] Dia Internacional da Energia Limpa
 DESCRIPTION:Entidade: ONU\nAssinalado pela FMC em: 2026\nFonte: https://www
  .un.org/en/observances/list-days-weeks
 CATEGORIES:Energia
@@ -32,10 +32,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pascoa-2025@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20250420
 DTEND;VALUE=DATE:20250421
-SUMMARY:Páscoa
+SUMMARY:[FMC] Páscoa
 DESCRIPTION:Assinalado pela FMC em: 2025\nEm 2025 a mensagem foi publicada 
  na Sexta-feira Santa.
 CATEGORIES:Institucional
@@ -43,10 +43,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:earth-2025@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20250422
 DTEND;VALUE=DATE:20250423
-SUMMARY:Dia Mundial da Terra
+SUMMARY:[FMC] Dia Mundial da Terra
 DESCRIPTION:Entidade: ONU\nAssinalado pela FMC em: 2024\, 2025\, 2026\nDesi
  gnação oficial da ONU: Dia Internacional da Mãe Terra.\nFonte: https://
  www.un.org/en/observances/list-days-weeks
@@ -55,30 +55,30 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fmc-anniversary-2025@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20250517
 DTEND;VALUE=DATE:20250518
-SUMMARY:4.º Aniversário da Fundação Mestre Casais
+SUMMARY:[FMC] 4.º Aniversário da Fundação Mestre Casais
 DESCRIPTION:Entidade: FMC\nAssinalado pela FMC em: 2024\, 2025\, 2026
 CATEGORIES:Institucional
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:casais-anniversary-2025@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20250523
 DTEND;VALUE=DATE:20250524
-SUMMARY:67.º Aniversário do Grupo Casais
+SUMMARY:[FMC] 67.º Aniversário do Grupo Casais
 DESCRIPTION:Entidade: Grupo Casais\nAssinalado pela FMC em: 2025\, 2026
 CATEGORIES:Institucional
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:environment-2025@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20250605
 DTEND;VALUE=DATE:20250606
-SUMMARY:Dia Mundial do Ambiente
+SUMMARY:[FMC] Dia Mundial do Ambiente
 DESCRIPTION:Entidade: ONU\nAssinalado pela FMC em: 2024\, 2025\, 2026\nFont
  e: https://www.un.org/en/observances/list-days-weeks
 CATEGORIES:Ambiente
@@ -86,10 +86,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:car-free-2025@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20250922
 DTEND;VALUE=DATE:20250923
-SUMMARY:Dia Europeu Sem Carros
+SUMMARY:[FMC] Dia Europeu Sem Carros
 DESCRIPTION:Entidade: União Europeia\nAssinalado pela FMC em: 2025\nEncerr
  a a Semana Europeia da Mobilidade (16 a 22 de setembro).\nFonte: https://c
  ommission.europa.eu/news-and-media/news/week-raise-awareness-about-sustain
@@ -99,40 +99,40 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sustainability-pt-2025@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20250925
 DTEND;VALUE=DATE:20250926
-SUMMARY:Dia Nacional da Sustentabilidade
+SUMMARY:[FMC] Dia Nacional da Sustentabilidade
 DESCRIPTION:Entidade: Portugal\nAssinalado pela FMC em: 2025
 CATEGORIES:Sustentabilidade
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:foundations-2025@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20251001
 DTEND;VALUE=DATE:20251002
-SUMMARY:Dia Europeu das Fundações e dos Doadores
+SUMMARY:[FMC] Dia Europeu das Fundações e dos Doadores
 DESCRIPTION:Entidade: Europa\nAssinalado pela FMC em: 2025\, 2026
 CATEGORIES:Institucional
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mestre-casais-2025@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20251114
 DTEND;VALUE=DATE:20251115
-SUMMARY:Evocação do Mestre Casais
+SUMMARY:[FMC] Evocação do Mestre Casais
 DESCRIPTION:Entidade: FMC\nAssinalado pela FMC em: 2024\, 2025\, 2026
 CATEGORIES:Institucional
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:natal-2025@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20251224
 DTEND;VALUE=DATE:20251225
-SUMMARY:Natal
+SUMMARY:[FMC] Natal
 DESCRIPTION:Assinalado pela FMC em: 2024\, 2025\nMensagem de Natal\, public
  ada a 24 de dezembro.
 CATEGORIES:Institucional
@@ -140,10 +140,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ano-novo-2026@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
-SUMMARY:Ano Novo
+SUMMARY:[FMC] Ano Novo
 DESCRIPTION:Assinalado pela FMC em: 2024\, 2026\nMensagem de Ano Novo. Em 2
  024 foi publicada a 31 de dezembro
 CATEGORIES:Institucional
@@ -151,10 +151,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:clean-energy-2026@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20260126
 DTEND;VALUE=DATE:20260127
-SUMMARY:Dia Internacional da Energia Limpa
+SUMMARY:[FMC] Dia Internacional da Energia Limpa
 DESCRIPTION:Entidade: ONU\nAssinalado pela FMC em: 2026\nFonte: https://www
  .un.org/en/observances/list-days-weeks
 CATEGORIES:Energia
@@ -162,10 +162,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pascoa-2026@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20260405
 DTEND;VALUE=DATE:20260406
-SUMMARY:Páscoa
+SUMMARY:[FMC] Páscoa
 DESCRIPTION:Assinalado pela FMC em: 2025\nEm 2025 a mensagem foi publicada 
  na Sexta-feira Santa.
 CATEGORIES:Institucional
@@ -173,10 +173,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:earth-2026@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20260422
 DTEND;VALUE=DATE:20260423
-SUMMARY:Dia Mundial da Terra
+SUMMARY:[FMC] Dia Mundial da Terra
 DESCRIPTION:Entidade: ONU\nAssinalado pela FMC em: 2024\, 2025\, 2026\nDesi
  gnação oficial da ONU: Dia Internacional da Mãe Terra.\nFonte: https://
  www.un.org/en/observances/list-days-weeks
@@ -185,30 +185,30 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fmc-anniversary-2026@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20260517
 DTEND;VALUE=DATE:20260518
-SUMMARY:5.º Aniversário da Fundação Mestre Casais
+SUMMARY:[FMC] 5.º Aniversário da Fundação Mestre Casais
 DESCRIPTION:Entidade: FMC\nAssinalado pela FMC em: 2024\, 2025\, 2026
 CATEGORIES:Institucional
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:casais-anniversary-2026@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20260523
 DTEND;VALUE=DATE:20260524
-SUMMARY:68.º Aniversário do Grupo Casais
+SUMMARY:[FMC] 68.º Aniversário do Grupo Casais
 DESCRIPTION:Entidade: Grupo Casais\nAssinalado pela FMC em: 2025\, 2026
 CATEGORIES:Institucional
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:environment-2026@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20260605
 DTEND;VALUE=DATE:20260606
-SUMMARY:Dia Mundial do Ambiente
+SUMMARY:[FMC] Dia Mundial do Ambiente
 DESCRIPTION:Entidade: ONU\nAssinalado pela FMC em: 2024\, 2025\, 2026\nFont
  e: https://www.un.org/en/observances/list-days-weeks
 CATEGORIES:Ambiente
@@ -216,10 +216,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:car-free-2026@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20260922
 DTEND;VALUE=DATE:20260923
-SUMMARY:Dia Europeu Sem Carros
+SUMMARY:[FMC] Dia Europeu Sem Carros
 DESCRIPTION:Entidade: União Europeia\nAssinalado pela FMC em: 2025\nEncerr
  a a Semana Europeia da Mobilidade (16 a 22 de setembro).\nFonte: https://c
  ommission.europa.eu/news-and-media/news/week-raise-awareness-about-sustain
@@ -229,40 +229,40 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sustainability-pt-2026@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20260925
 DTEND;VALUE=DATE:20260926
-SUMMARY:Dia Nacional da Sustentabilidade
+SUMMARY:[FMC] Dia Nacional da Sustentabilidade
 DESCRIPTION:Entidade: Portugal\nAssinalado pela FMC em: 2025
 CATEGORIES:Sustentabilidade
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:foundations-2026@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
-SUMMARY:Dia Europeu das Fundações e dos Doadores
+SUMMARY:[FMC] Dia Europeu das Fundações e dos Doadores
 DESCRIPTION:Entidade: Europa\nAssinalado pela FMC em: 2025\, 2026
 CATEGORIES:Institucional
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mestre-casais-2026@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
-SUMMARY:Evocação do Mestre Casais
+SUMMARY:[FMC] Evocação do Mestre Casais
 DESCRIPTION:Entidade: FMC\nAssinalado pela FMC em: 2024\, 2025\, 2026
 CATEGORIES:Institucional
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:natal-2026@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-SUMMARY:Natal
+SUMMARY:[FMC] Natal
 DESCRIPTION:Assinalado pela FMC em: 2024\, 2025\nMensagem de Natal\, public
  ada a 24 de dezembro.
 CATEGORIES:Institucional
@@ -270,10 +270,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ano-novo-2027@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:Ano Novo
+SUMMARY:[FMC] Ano Novo
 DESCRIPTION:Assinalado pela FMC em: 2024\, 2026\nMensagem de Ano Novo. Em 2
  024 foi publicada a 31 de dezembro
 CATEGORIES:Institucional
@@ -281,10 +281,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:clean-energy-2027@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
-SUMMARY:Dia Internacional da Energia Limpa
+SUMMARY:[FMC] Dia Internacional da Energia Limpa
 DESCRIPTION:Entidade: ONU\nAssinalado pela FMC em: 2026\nFonte: https://www
  .un.org/en/observances/list-days-weeks
 CATEGORIES:Energia
@@ -292,10 +292,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pascoa-2027@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
-SUMMARY:Páscoa
+SUMMARY:[FMC] Páscoa
 DESCRIPTION:Assinalado pela FMC em: 2025\nEm 2025 a mensagem foi publicada 
  na Sexta-feira Santa.
 CATEGORIES:Institucional
@@ -303,10 +303,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:earth-2027@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
-SUMMARY:Dia Mundial da Terra
+SUMMARY:[FMC] Dia Mundial da Terra
 DESCRIPTION:Entidade: ONU\nAssinalado pela FMC em: 2024\, 2025\, 2026\nDesi
  gnação oficial da ONU: Dia Internacional da Mãe Terra.\nFonte: https://
  www.un.org/en/observances/list-days-weeks
@@ -315,30 +315,30 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fmc-anniversary-2027@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270518
-SUMMARY:6.º Aniversário da Fundação Mestre Casais
+SUMMARY:[FMC] 6.º Aniversário da Fundação Mestre Casais
 DESCRIPTION:Entidade: FMC\nAssinalado pela FMC em: 2024\, 2025\, 2026
 CATEGORIES:Institucional
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:casais-anniversary-2027@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
-SUMMARY:69.º Aniversário do Grupo Casais
+SUMMARY:[FMC] 69.º Aniversário do Grupo Casais
 DESCRIPTION:Entidade: Grupo Casais\nAssinalado pela FMC em: 2025\, 2026
 CATEGORIES:Institucional
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:environment-2027@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270606
-SUMMARY:Dia Mundial do Ambiente
+SUMMARY:[FMC] Dia Mundial do Ambiente
 DESCRIPTION:Entidade: ONU\nAssinalado pela FMC em: 2024\, 2025\, 2026\nFont
  e: https://www.un.org/en/observances/list-days-weeks
 CATEGORIES:Ambiente
@@ -346,10 +346,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:car-free-2027@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20270922
 DTEND;VALUE=DATE:20270923
-SUMMARY:Dia Europeu Sem Carros
+SUMMARY:[FMC] Dia Europeu Sem Carros
 DESCRIPTION:Entidade: União Europeia\nAssinalado pela FMC em: 2025\nEncerr
  a a Semana Europeia da Mobilidade (16 a 22 de setembro).\nFonte: https://c
  ommission.europa.eu/news-and-media/news/week-raise-awareness-about-sustain
@@ -359,40 +359,40 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sustainability-pt-2027@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20270925
 DTEND;VALUE=DATE:20270926
-SUMMARY:Dia Nacional da Sustentabilidade
+SUMMARY:[FMC] Dia Nacional da Sustentabilidade
 DESCRIPTION:Entidade: Portugal\nAssinalado pela FMC em: 2025
 CATEGORIES:Sustentabilidade
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:foundations-2027@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20271001
 DTEND;VALUE=DATE:20271002
-SUMMARY:Dia Europeu das Fundações e dos Doadores
+SUMMARY:[FMC] Dia Europeu das Fundações e dos Doadores
 DESCRIPTION:Entidade: Europa\nAssinalado pela FMC em: 2025\, 2026
 CATEGORIES:Institucional
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mestre-casais-2027@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20271114
 DTEND;VALUE=DATE:20271115
-SUMMARY:Evocação do Mestre Casais
+SUMMARY:[FMC] Evocação do Mestre Casais
 DESCRIPTION:Entidade: FMC\nAssinalado pela FMC em: 2024\, 2025\, 2026
 CATEGORIES:Institucional
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:natal-2027@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20271224
 DTEND;VALUE=DATE:20271225
-SUMMARY:Natal
+SUMMARY:[FMC] Natal
 DESCRIPTION:Assinalado pela FMC em: 2024\, 2025\nMensagem de Natal\, public
  ada a 24 de dezembro.
 CATEGORIES:Institucional
@@ -400,10 +400,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ano-novo-2028@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20280101
 DTEND;VALUE=DATE:20280102
-SUMMARY:Ano Novo
+SUMMARY:[FMC] Ano Novo
 DESCRIPTION:Assinalado pela FMC em: 2024\, 2026\nMensagem de Ano Novo. Em 2
  024 foi publicada a 31 de dezembro
 CATEGORIES:Institucional
@@ -411,10 +411,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:clean-energy-2028@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20280126
 DTEND;VALUE=DATE:20280127
-SUMMARY:Dia Internacional da Energia Limpa
+SUMMARY:[FMC] Dia Internacional da Energia Limpa
 DESCRIPTION:Entidade: ONU\nAssinalado pela FMC em: 2026\nFonte: https://www
  .un.org/en/observances/list-days-weeks
 CATEGORIES:Energia
@@ -422,10 +422,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pascoa-2028@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20280416
 DTEND;VALUE=DATE:20280417
-SUMMARY:Páscoa
+SUMMARY:[FMC] Páscoa
 DESCRIPTION:Assinalado pela FMC em: 2025\nEm 2025 a mensagem foi publicada 
  na Sexta-feira Santa.
 CATEGORIES:Institucional
@@ -433,10 +433,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:earth-2028@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20280422
 DTEND;VALUE=DATE:20280423
-SUMMARY:Dia Mundial da Terra
+SUMMARY:[FMC] Dia Mundial da Terra
 DESCRIPTION:Entidade: ONU\nAssinalado pela FMC em: 2024\, 2025\, 2026\nDesi
  gnação oficial da ONU: Dia Internacional da Mãe Terra.\nFonte: https://
  www.un.org/en/observances/list-days-weeks
@@ -445,30 +445,30 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fmc-anniversary-2028@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20280517
 DTEND;VALUE=DATE:20280518
-SUMMARY:7.º Aniversário da Fundação Mestre Casais
+SUMMARY:[FMC] 7.º Aniversário da Fundação Mestre Casais
 DESCRIPTION:Entidade: FMC\nAssinalado pela FMC em: 2024\, 2025\, 2026
 CATEGORIES:Institucional
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:casais-anniversary-2028@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20280523
 DTEND;VALUE=DATE:20280524
-SUMMARY:70.º Aniversário do Grupo Casais
+SUMMARY:[FMC] 70.º Aniversário do Grupo Casais
 DESCRIPTION:Entidade: Grupo Casais\nAssinalado pela FMC em: 2025\, 2026
 CATEGORIES:Institucional
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:environment-2028@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20280605
 DTEND;VALUE=DATE:20280606
-SUMMARY:Dia Mundial do Ambiente
+SUMMARY:[FMC] Dia Mundial do Ambiente
 DESCRIPTION:Entidade: ONU\nAssinalado pela FMC em: 2024\, 2025\, 2026\nFont
  e: https://www.un.org/en/observances/list-days-weeks
 CATEGORIES:Ambiente
@@ -476,10 +476,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:car-free-2028@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20280922
 DTEND;VALUE=DATE:20280923
-SUMMARY:Dia Europeu Sem Carros
+SUMMARY:[FMC] Dia Europeu Sem Carros
 DESCRIPTION:Entidade: União Europeia\nAssinalado pela FMC em: 2025\nEncerr
  a a Semana Europeia da Mobilidade (16 a 22 de setembro).\nFonte: https://c
  ommission.europa.eu/news-and-media/news/week-raise-awareness-about-sustain
@@ -489,40 +489,40 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sustainability-pt-2028@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20280925
 DTEND;VALUE=DATE:20280926
-SUMMARY:Dia Nacional da Sustentabilidade
+SUMMARY:[FMC] Dia Nacional da Sustentabilidade
 DESCRIPTION:Entidade: Portugal\nAssinalado pela FMC em: 2025
 CATEGORIES:Sustentabilidade
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:foundations-2028@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20281001
 DTEND;VALUE=DATE:20281002
-SUMMARY:Dia Europeu das Fundações e dos Doadores
+SUMMARY:[FMC] Dia Europeu das Fundações e dos Doadores
 DESCRIPTION:Entidade: Europa\nAssinalado pela FMC em: 2025\, 2026
 CATEGORIES:Institucional
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mestre-casais-2028@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20281114
 DTEND;VALUE=DATE:20281115
-SUMMARY:Evocação do Mestre Casais
+SUMMARY:[FMC] Evocação do Mestre Casais
 DESCRIPTION:Entidade: FMC\nAssinalado pela FMC em: 2024\, 2025\, 2026
 CATEGORIES:Institucional
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:natal-2028@datas-tematicas.fmc
-DTSTAMP:20261208T221608Z
+DTSTAMP:20261208T221850Z
 DTSTART;VALUE=DATE:20281224
 DTEND;VALUE=DATE:20281225
-SUMMARY:Natal
+SUMMARY:[FMC] Natal
 DESCRIPTION:Assinalado pela FMC em: 2024\, 2025\nMensagem de Natal\, public
  ada a 24 de dezembro.
 CATEGORIES:Institucional
